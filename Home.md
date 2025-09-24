@@ -13,3 +13,14 @@
   <br>
   <img src="images/en-US/CellsAbove.png">
 </details>
+
+<details>
+  <summary>Haz clic aquí para ver el video</summary>
+  <br>
+  <video src="images/en-US/Copy.gif">
+</details>
+<details>
+  <summary>Haz clic aquí para ver el video</summary>
+  <br>
+  <img src="images/en-US/Copy.gif">
+</details>
