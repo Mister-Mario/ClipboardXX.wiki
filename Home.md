@@ -1,8 +1,15 @@
 # Welcome to the Clipboard++ wiki!
 
 ## Help guides
-* [English](./help-guides/help-en_US.md)
-* [Español](./help-guides/help-es_ES.md)
+* [English](https://github.com/Mister-Mario/ClipboardXX/wiki/help-en_US)
+* [Español](https://github.com/Mister-Mario/ClipboardXX/wiki/help-es-ES)
 
 ## Documentation
 [Doxygen](https://mister-mario.github.io/ClipboardXX/index.html)
+
+
+<details>
+  <summary>Haz clic aquí para ver el video</summary>
+  <br>
+  <img src="images/en-US/CellsAbove.png">
+</details>
