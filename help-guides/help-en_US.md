@@ -33,7 +33,7 @@ We have 2 different ways of searching content
 As we saw Clipboard is the selected cell and by using the **↑ and ↓ keys** on your keyboard we can select other cells.
 
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Move.gif">
 </details>
@@ -43,7 +43,7 @@ The second method is by using the search text on top.
 This can be accesed via a click or via a tab. After that introduce the text that might contain some cells:
 
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Search.gif">
 </details>
@@ -59,7 +59,7 @@ Copy:
  3. Select the Load option of the desired memory cell.
 
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Copy.gif">
 </details>
@@ -70,7 +70,7 @@ Paste:
  3. Select the Paste option of the desired memory cell.
 
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Paste.gif">
 </details>
@@ -86,7 +86,7 @@ If a shortcut is not working:
 To access the expanded view of Clipboard++ just click the Expand button on shortcuts view
 
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Expand.gif">
 </details>
@@ -100,7 +100,7 @@ For changing the selected cell we know have access to some buttons
 We can modify the contents of a memory cell by loading some text through the text input or by clearing the existant text.
 
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Load&Clear.gif">
 </details>
@@ -117,7 +117,7 @@ For editing a shortcut:
   3. Confirm
  
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Edit.gif">
 </details> 
@@ -159,7 +159,7 @@ For quitting Clipboard++ it is not enough to close the window.
 You will need to use the Quit option on the system tray icon. (Ussually at the down-rigth corner of the screen)
 
 <details>
-  <summary>Gif representation</summary>
+  <summary>**Gif representation**</summary>
   <br>
   <img src="./images/en-US/Quit.gif">
 </details>
