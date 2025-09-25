@@ -30,21 +30,23 @@ The shorcuts view is the main view of Clipboard++.
 ### Searching for contents
 We have 2 different ways of searching content
 #### Manual search
-As we saw Clipboard is the selected cell and by using the **up and down keys** on your keyboard we can select other cells.
+As we saw Clipboard is the selected cell and by using the **↑ and ↓ keys** on your keyboard we can select other cells.
 
-![SelectedCell](./images/en-US/Move.gif)
-
-There are some visual guides to show if there are more cells below or above:
-
-![CellsBelow](./images/en-US/CellsBelow.png)
-
-![CellsAbove](./images/en-US/CellsAbove.png)
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Move.gif">
+</details>
 
 #### Text search
 The second method is by using the search text on top.
 This can be accesed via a click or via a tab. After that introduce the text that might contain some cells:
 
-![Search](./images/en-US/Search.gif)
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Search.gif">
+</details>
 
 If you have many results you can also move up or down to reach the desired cell.
 
@@ -56,14 +58,22 @@ Copy:
  2. Open the shortcuts window with the Win+Alt+V shortcut.
  3. Select the Load option of the desired memory cell.
 
-![Copy](./images/en-US/Copy.gif)
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Copy.gif">
+</details>
 
 Paste:
  1. Place the cursor where you want to paste the text.
  2. Open the shortcuts window with the Win+Alt+V shortcut.
  3. Select the Paste option of the desired memory cell.
 
-![Paste](./images/en-US/Paste.gif)
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Paste.gif">
+</details>
 
 ### Using shortucts
 Every cell has a defined load and a defined paste shorcut as seeing in [Shortcuts](#shortcuts)
@@ -75,8 +85,11 @@ If a shortcut is not working:
 ## Expanded View
 To access the expanded view of Clipboard++ just click the Expand button on shortcuts view
 
-![Expand](./images/en-US/Expand.gif)
-
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Expand.gif">
+</details>
 
 **In this window no shorcuts can be done**
 
@@ -86,7 +99,11 @@ For changing the selected cell we know have access to some buttons
 #### Modifying content
 We can modify the contents of a memory cell by loading some text through the text input or by clearing the existant text.
 
-![Load and Clear](./images/en-US/Load&Clear.gif)
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Load&Clear.gif">
+</details>
 
 #### Modifying clipboard
 We can also load any text from any of the memory cells to the clipboard with the load to clipboard button
@@ -99,7 +116,11 @@ For editing a shortcut:
   2. Press the desired shorcut
   3. Confirm
  
-![Edit](./images/en-US/Edit.gif)
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Edit.gif">
+</details> 
 
 ##### Good practices
 
@@ -135,6 +156,10 @@ Any other way might make that the [Shortcuts View](#shortcuts-view) doesn't work
 ## Quitting
 
 For quitting Clipboard++ it is not enough to close the window.
-You will need to use the Quit option on the system tray icon.
+You will need to use the Quit option on the system tray icon. (Ussually at the down-rigth corner of the screen)
 
-![Quit](./images/en-US/Quit.gif)
+<details>
+  <summary>Gif representation</summary>
+  <br>
+  <img src="./images/en-US/Quit.gif">
+</details>
