@@ -32,11 +32,13 @@ We have 2 different ways of searching content
 #### Manual search
 As we saw Clipboard is the selected cell and by using the **↑ and ↓ keys** on your keyboard we can select other cells.
 
+<hr>
 <details>
   <summary><strong>Gif representation</strong></summary>
   <br>
   <img src="./images/en-US/Move.gif">
 </details>
+<hr>
 
 #### Text search
 The second method is by using the search text on top.
