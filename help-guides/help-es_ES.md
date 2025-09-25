@@ -172,7 +172,7 @@ Cualquier otra forma podría hacer que la [Vista de Atajos](#vista-de-atajos) no
 ## Cerrar completamente de la aplicación
 
 Para salir de Clipboard++ no es suficiente con cerrar la ventana.
-Necesitarás usar la opción Salir en el icono de la bandeja del sistema.
+Necesitarás usar la opción Salir en el icono de la bandeja del sistema (Suele estar en la esquina de abajo a la derecha de la pantalla).
 
 <hr> 
 <details>
