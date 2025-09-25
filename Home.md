@@ -17,7 +17,7 @@
 <details>
   <summary>Haz clic aquí para ver el video</summary>
   <br>
-  <video src="videos/en-US/test.mp4">
+  <video src="../videos/en-US/test.mp4">
 </details>
 <details>
   <summary>Haz clic aquí para ver el video</summary>
@@ -28,7 +28,5 @@
 <details>
   <summary>Haz clic aquí para ver el video</summary>
   <br>
-  <video width="320" height="240" controls>
-    <source src="videos/en-US/test.mp4" type="video/mp4">
-  </video>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/Vfigus0feCs" frameborder="0" allowfullscreen></iframe>
 </details>
