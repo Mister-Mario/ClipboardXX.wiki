@@ -34,7 +34,7 @@ As we saw Clipboard is the selected cell and by using the **↑ and ↓ keys** o
 
 <hr>
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Move.gif">
 </details>
@@ -46,7 +46,7 @@ This can be accesed via a click or via a tab. After that introduce the text that
 
 <hr>
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Search.gif">
 </details>
@@ -64,7 +64,7 @@ Copy:
 
 <hr>
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Copy.gif">
 </details>
@@ -77,7 +77,7 @@ Paste:
 
 <hr>
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Paste.gif">
 </details>
@@ -95,7 +95,7 @@ To access the expanded view of Clipboard++ just click the Expand button on short
 
 <hr>
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Expand.gif">
 </details>
@@ -111,7 +111,7 @@ We can modify the contents of a memory cell by loading some text through the tex
 
 <hr>
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Load&Clear.gif">
 </details>
@@ -130,7 +130,7 @@ For editing a shortcut:
 
 <hr> 
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Edit.gif">
 </details> 
@@ -173,7 +173,7 @@ For quitting Clipboard++ it is not enough to close the window.
 You will need to use the Quit option on the system tray icon. (Ussually at the down-rigth corner of the screen)
 <hr>
 <details>
-  <summary><strong>Gif representation</strong></summary>
+  <summary> Gif representation</summary>
   <br>
   <img src="./images/en-US/Quit.gif">
 </details>

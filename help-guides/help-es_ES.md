@@ -30,20 +30,27 @@ La vista de atajos es la vista principal de Clipboard++.
 ### Búsqueda de contenidos
 Tenemos 2 formas diferentes de buscar contenido.
 #### Búsqueda manual
-Como vimos, el Portapapeles es la celda seleccionada y usando las **teclas de flecha arriba y abajo** en tu teclado podemos seleccionar otras celdas.
+Como vimos, el Portapapeles es la celda seleccionada y usando las **teclas ↑ y ↓** en tu teclado podemos seleccionar otras celdas.
 
-![CeldaSeleccionada](./images/en-US/Move.gif)
-
-Hay algunas guías visuales para mostrar si hay más celdas debajo o arriba:
-
-![CeldasDebajo](./images/en-US/CellsBelow.png)
-
-![CeldasArriba](./images/en-US/CellsAbove.png)
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Move.gif">
+</details> 
+<hr>
 
 #### Búsqueda por texto
 El segundo método es usando la barra de búsqueda en la parte superior.
 Se puede acceder a ella con un clic o con la tecla de tabulación. Después, introduce el texto que puedan contener algunas celdas:
-![Búsqueda](./images/en-US/Search.gif)
+
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Search.gif">
+</details> 
+<hr>
 
 Si tienes muchos resultados, también puedes moverte hacia arriba o hacia abajo para alcanzar la celda deseada.
 
@@ -55,14 +62,26 @@ Copiar:
  2. Abre la ventana de atajos con Win+Alt+V.
  3. Selecciona la opción de Cargar en la celda de memoria deseada.
 
-![Copiar](./images/en-US/Copy.gif)
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Copy.gif">
+</details> 
+<hr>
 
 Pegar:
  1. Posiciona el cursor donde quieras pegar el texto.
  2. Abre la ventana de atajos con Win+Alt+V.
  3. Selecciona la opción de Pegar en la celda de memoria deseada.
 
-![Pegar](./images/en-US/Paste.gif)
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Paste.gif">
+</details> 
+<hr>
 
 ### Uso de atajos
 Cada celda tiene un atajo definido para cargar y otro para pegar, como se ve en [Atajos](#atajos).
@@ -75,7 +94,13 @@ Si un atajo no funciona:
 ## Vista Expandida
 Para acceder a la vista expandida de Clipboard++, simplemente haz clic en el botón Expandir en la vista de atajos.
 
-![Expand](./images/en-US/Expand.gif)
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Expand.gif">
+</details> 
+<hr>
 
 **En esta ventana no se pueden ejecutar atajos**
 
@@ -85,7 +110,13 @@ Para cambiar la celda seleccionada ahora tenemos acceso a algunos botones.
 #### Modificar contenido
 Podemos modificar el contenido de una celda de memoria cargando texto a través de la entrada de texto o borrando el texto existente.
 
-![Load and Clear](./images/en-US/Load&Clear.gif)
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Load&Clear.gif">
+</details> 
+<hr>
 
 #### Modificar portapapeles
 También podemos cargar cualquier texto de cualquiera de las celdas de memoria al portapapeles con el botón de cargar al portapapeles.
@@ -98,8 +129,13 @@ Para editar un atajo:
   2. Pulsa el atajo deseado.
   3. Confirma.
 
-![Edit](./images/en-US/Edit.gif)
-
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Edit.gif">
+</details> 
+<hr>
 ##### Buenas prácticas
 
 Para una mejor experiencia usando Clipboard++, se recomienda usar este patrón para los atajos:
@@ -138,4 +174,9 @@ Cualquier otra forma podría hacer que la [Vista de Atajos](#vista-de-atajos) no
 Para salir de Clipboard++ no es suficiente con cerrar la ventana.
 Necesitarás usar la opción Salir en el icono de la bandeja del sistema.
 
-![Quit](./images/en-US/Quit.gif)
+<hr> 
+<details>
+  <summary> Representación en formato Gif</summary>
+  <br>
+  <img src="./images/en-US/Quit.gif">
+</details> 
